@@ -1,0 +1,57 @@
+<!-- Delta Code -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App(Building ToDo with DOM)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Todo App</h1>
+    <input type="text" placeholder="enter your task">
+    <button>Add Task</button>
+    <ul>
+        <li>Eat <button class="delete">Delete</button></li>
+        <li>Sleep <button class="delete">Delete</button></li>
+    </ul>
+
+    <script src="app.js"></script>
+</body>
+</html> -->
+
+
+<!-- My Code -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App(Building ToDo with DOM)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div id="todo">
+        <div id="head">
+            <h1 id="heading">My To-Do List</h1>
+        </div>
+        <div id="body">
+            <br>
+            <div id="bodyTop">
+                <input type="text" placeholder="enter your task" id="inp">
+                <button id="addBtn">Add Task</button>
+            </div>
+            <div id="bodyBottom">
+                <ul id="allTsk"></ul>
+            </div>
+            <br>
+        </div>
+        <div id="foot">
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

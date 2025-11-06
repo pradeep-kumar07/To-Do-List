@@ -1,0 +1,69 @@
+/* Delta Code */
+/* no code */
+
+
+/* My Code */
+#todo{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 60%;
+    margin: auto;
+    margin-top: 75px;
+}
+
+#heading{
+    margin: 0;
+    text-align: center;
+    color: #592E83;
+    font-weight: 700;
+}
+
+#bodyTop{
+    text-align: center;
+}
+
+#foot{
+    text-align: center;
+}
+
+.ulItem{
+    margin-bottom: 10px;
+    color: #69306D;
+}
+
+#head{
+    margin-bottom: 30px;
+}
+
+#body{
+    margin-bottom: 15px;
+    background-color: #ffeafc;
+    box-shadow: 1px 1px 20px #df9dc4;
+    border-radius: 10px;
+}
+
+#bodyTop{
+    margin-bottom: 20px;
+}
+
+#allTsk{
+    padding-left: 6rem;
+}
+
+.deleteBtn{
+    margin-left: 10px;
+    background-color: #EF959C;
+}
+
+#addBtn{
+    height: 31px;
+    border-radius: 5px;
+    background-color: #ffeafc;
+    border: 1px solid #23CE6B;
+    color: #23CE6B;
+}
+
+#addBtn:hover{
+    background-color: #23CE6B;
+    color: white;
+    transition-duration: 0.25s;
+}
